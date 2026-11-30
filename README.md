@@ -19,7 +19,7 @@ Buscador, registro y rating de hamburgueserías a lo largo de todo Chile. Mobile
 pnpm install
 cp .env.example .env.local
 # generar AUTH_SECRET: openssl rand -base64 32
-# (o pegale cualquier string largo en dev)
+# (o pega cualquier string largo en dev)
 
 pnpm db:up                # levanta Postgres + PostGIS
 pnpm db:push              # crea las tablas
@@ -29,7 +29,7 @@ pnpm db:seed              # carga ~12 hamburgueserías de Quillota
 pnpm dev                  # → http://localhost:3000
 ```
 
-**Modo demo (sin Docker):** si saltás todo lo de `db:*`, el proyecto igual corre con datos mock — los servicios detectan que no hay `DATABASE_URL` y caen al fallback automáticamente.
+**Modo demo (sin Docker):** si te saltas todo lo de `db:*`, el proyecto corre igual con datos mock — los servicios detectan que no hay `DATABASE_URL` y caen al fallback automáticamente.
 
 ## Stack
 
